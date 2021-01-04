@@ -1,6 +1,6 @@
 Welcome to the user-sujan wiki!
-
-# tittle of the document
+# Table of contents
+1. [tittle](#tittle-of-the-document)
 ## sub tittle 
 
 |column 1|column 2|column 3
